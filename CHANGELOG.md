@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here. Versions follow [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- Privacy Policy (PRIVACY.md) and Terms of Service (TERMS.md).
+- README section explaining what the plugin does when it runs.
+
 ## [0.1.1] - 2026-12-11
 
 ### Changed

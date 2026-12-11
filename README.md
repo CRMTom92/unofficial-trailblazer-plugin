@@ -38,6 +38,17 @@ In the Claude app, download the `.plugin` file from the [Releases](https://githu
 
 Other Slack workspaces may use different layouts, so the skill asks before running anywhere else. Slack's interface changes over time, so if flagging stops working, please open an issue.
 
+## What the plugin does when it runs
+
+The plugin contains one skill: written instructions for Claude. It has no MCP servers, hooks, background scripts or network calls of its own.
+
+When you run it, Claude uses Claude in Chrome to:
+- read the Slack search results in your open tab, to summarise them for you
+- run JavaScript in that tab to open each message's menu and submit Slack's "Flag message" form, using your own Slack session
+- send each flag to the workspace's Content Admins through Slack's normal flagging feature
+
+Nothing is sent to the author or any other third party. See the [Privacy Policy](PRIVACY.md) for details.
+
 ## Use responsibly
 Only flag content that breaks the community's rules. Flags go to the workspace's Content Admins, who make the final call.
 
@@ -53,5 +64,8 @@ Only flag content that breaks the community's rules. Flags go to the workspace's
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. Claude Code users get new versions by updating the plugin. Claude app users can download the latest `.plugin` file from [Releases](https://github.com/CRMTom92/unofficial-trailblazer-plugin/releases).
 
-## Licence
-MIT. See [LICENSE](LICENSE).
+## Legal
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Service](TERMS.md)
+- Licence: MIT. See [LICENSE](LICENSE).
