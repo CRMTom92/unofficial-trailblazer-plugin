@@ -1,0 +1,75 @@
+name: Bug report
+description: Flagging failed or the skill didn't behave as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this.
+
+        **Issues are public.** Please do not include spammers' usernames, message text, channel names, or screenshots of Slack search results. The result counts and the step that failed are enough to investigate.
+  - type: input
+    id: date
+    attributes:
+      label: Date of the run
+      placeholder: e.g. 11 Dec 2026
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Where did you run it?
+      options:
+        - Claude Code
+        - Claude app (desktop or web)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      placeholder: e.g. 0.1.0
+  - type: input
+    id: counts
+    attributes:
+      label: Result counts Claude reported
+      placeholder: e.g. 12 flagged, 3 unconfirmed, 1 no button
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: Which step went wrong?
+      options:
+        - Checking the results / confirmation
+        - Opening the message menu (no button / no flag item)
+        - Filling in the flag reason (no textarea)
+        - Submitting or confirming the flag (unconfirmed)
+        - Moving to the next page
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: member
+    attributes:
+      label: Were you a member of the channels the messages were in?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what happened instead. Leave out names and message content.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I haven't included usernames, message text, channel names or screenshots of search results.
+          required: true

@@ -1,0 +1,22 @@
+{
+  "name": "unofficial-trailblazer-slack-bulk-flag",
+  "version": "0.1.0",
+  "description": "Unofficial, community-made. Flag every message in a Trailblazer Community Slack (trailblazers.enterprise.slack.com) search to Content Admins with a given reason, using Claude in Chrome. Not affiliated with Salesforce or Slack.",
+  "author": {
+    "name": "Tom",
+    "url": "https://github.com/CRMTom92"
+  },
+  "keywords": [
+    "slack",
+    "trailblazer-community",
+    "moderation",
+    "spam",
+    "flag",
+    "chrome",
+    "unofficial"
+  ],
+  "homepage": "https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag",
+  "repository": "https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}
