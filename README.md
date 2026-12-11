@@ -13,17 +13,17 @@ Flags every message in an open search in the Trailblazer Community Slack (trailb
 In Claude Code (2.1.275 or later):
 
 ```
-/plugin install unofficial-trailblazer-plugin --marketplace CRMTom92/unofficial-trailblazer-slack-bulk-flag
+/plugin install unofficial-trailblazer-plugin --marketplace CRMTom92/unofficial-trailblazer-plugin
 ```
 
 Or in two steps:
 
 ```
-/plugin marketplace add CRMTom92/unofficial-trailblazer-slack-bulk-flag
+/plugin marketplace add CRMTom92/unofficial-trailblazer-plugin
 /plugin install unofficial-trailblazer-plugin@unofficial-trailblazer-plugin
 ```
 
-In the Claude app, download the `.plugin` file from the [Releases](https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag/releases) page and install it from there.
+In the Claude app, download the `.plugin` file from the [Releases](https://github.com/CRMTom92/unofficial-trailblazer-plugin/releases) page and install it from there.
 
 ## Requirements
 - Claude in Chrome, with a search open on trailblazers.enterprise.slack.com.
@@ -43,15 +43,15 @@ Only flag content that breaks the community's rules. Flags go to the workspace's
 
 ## Feedback and issues
 
-- **Something broke?** Open a [bug report](https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag/issues/new?template=bug_report.yml). Slack changes its layout from time to time, so failures usually mean the skill needs updating.
-- **Have an idea?** Open an [idea or improvement](https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag/issues/new?template=idea.yml) issue.
-- **Questions or general feedback?** Use [Discussions](https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag/discussions).
+- **Something broke?** Open a [bug report](https://github.com/CRMTom92/unofficial-trailblazer-plugin/issues/new?template=bug_report.yml). Slack changes its layout from time to time, so failures usually mean the skill needs updating.
+- **Have an idea?** Open an [idea or improvement](https://github.com/CRMTom92/unofficial-trailblazer-plugin/issues/new?template=idea.yml) issue.
+- **Questions or general feedback?** Use [Discussions](https://github.com/CRMTom92/unofficial-trailblazer-plugin/discussions).
 
 **Issues are public.** Don't include spammers' usernames, message text, channel names or screenshots of search results. The result counts Claude reports and the step that failed are enough.
 
 ## Updates
 
-See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. Claude Code users get new versions by updating the plugin. Claude app users can download the latest `.plugin` file from [Releases](https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag/releases).
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. Claude Code users get new versions by updating the plugin. Claude app users can download the latest `.plugin` file from [Releases](https://github.com/CRMTom92/unofficial-trailblazer-plugin/releases).
 
 ## Licence
 MIT. See [LICENSE](LICENSE).

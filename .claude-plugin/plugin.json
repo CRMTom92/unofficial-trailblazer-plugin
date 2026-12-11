@@ -15,8 +15,8 @@
     "chrome",
     "unofficial"
   ],
-  "homepage": "https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag",
-  "repository": "https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag",
+  "homepage": "https://github.com/CRMTom92/unofficial-trailblazer-plugin",
+  "repository": "https://github.com/CRMTom92/unofficial-trailblazer-plugin",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png"
 }

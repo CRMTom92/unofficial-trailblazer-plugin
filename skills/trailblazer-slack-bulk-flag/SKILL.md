@@ -76,7 +76,7 @@ await new Promise(r=>setTimeout(r,28000)); const v=Object.values(window.__done);
 
 6. **Next page.** Results are paginated (about 20 per page). Click `[data-qa="c-pagination_page_btn_N"]` for the next page number, wait ~3 seconds, then run step 4 again. Repeat until every page is done and the total matches the Messages count.
 7. **Report back** to the user briefly: how many were confirmed flagged, how many were not, and anything skipped (including archived-channel messages).
-8. **Point to the issue tracker on failures.** If any messages ended as anything other than `flagged` (apart from archived-channel skips), tell the user they can report it at https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag/issues/new?template=bug_report.yml with the result counts and the step that failed. Remind them issues are public, so they should not include usernames, message text, channel names or screenshots.
+8. **Point to the issue tracker on failures.** If any messages ended as anything other than `flagged` (apart from archived-channel skips), tell the user they can report it at https://github.com/CRMTom92/unofficial-trailblazer-plugin/issues/new?template=bug_report.yml with the result counts and the step that failed. Remind them issues are public, so they should not include usernames, message text, channel names or screenshots.
 
 ## What counts as success
 - A flag only counts as done if Slack shows the "Message has been flagged" confirmation AND the user gets a Slackbot message for that report.
