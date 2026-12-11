@@ -12,7 +12,7 @@
       "name": "unofficial-trailblazer-plugin",
       "source": "./",
       "description": "Unofficial, community-made Claude plugin for the Trailblazer Community. Includes a skill to bulk-flag spam in the Trailblazer Community Slack (trailblazers.enterprise.slack.com) to Content Admins, using Claude in Chrome. Not affiliated with Salesforce or Slack.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "license": "MIT"
     }
   ]

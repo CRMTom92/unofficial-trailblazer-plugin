@@ -2,7 +2,7 @@
 
 All notable changes to this plugin are listed here. Versions follow [semantic versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.1.2] - 2026-12-11
 
 ### Added
 - Privacy Policy (PRIVACY.md) and Terms of Service (TERMS.md).
