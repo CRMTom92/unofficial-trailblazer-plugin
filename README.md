@@ -1,6 +1,10 @@
-# Unofficial Trailblazer Slack Bulk Flag
+# Unofficial Trailblazer Plugin
 
 > Unofficial, community-made Claude plugin. Not created, endorsed or supported by Salesforce or Slack.
+
+## Skills
+
+### trailblazer-slack-bulk-flag
 
 Flags every message in an open search in the Trailblazer Community Slack (trailblazers.enterprise.slack.com) to Content Admins, with a reason you choose (default: Promotional Content). Useful for clearing out a spammer's posts.
 
@@ -9,14 +13,14 @@ Flags every message in an open search in the Trailblazer Community Slack (trailb
 In Claude Code (2.1.275 or later):
 
 ```
-/plugin install unofficial-trailblazer-slack-bulk-flag --marketplace CRMTom92/unofficial-trailblazer-slack-bulk-flag
+/plugin install unofficial-trailblazer-plugin --marketplace CRMTom92/unofficial-trailblazer-slack-bulk-flag
 ```
 
 Or in two steps:
 
 ```
 /plugin marketplace add CRMTom92/unofficial-trailblazer-slack-bulk-flag
-/plugin install unofficial-trailblazer-slack-bulk-flag@unofficial-trailblazer-slack-bulk-flag
+/plugin install unofficial-trailblazer-plugin@unofficial-trailblazer-plugin
 ```
 
 In the Claude app, download the `.plugin` file from the [Releases](https://github.com/CRMTom92/unofficial-trailblazer-slack-bulk-flag/releases) page and install it from there.
@@ -27,7 +31,7 @@ In the Claude app, download the `.plugin` file from the [Releases](https://githu
 
 ## How to use
 1. In Slack, search for the posts you want to report, e.g. `from:@Name keyword`.
-2. Ask Claude to flag all the results, or run `/unofficial-trailblazer-slack-bulk-flag`.
+2. Ask Claude to flag all the results, or run `/trailblazer-slack-bulk-flag`.
 3. Claude checks you're in the Trailblazer Community workspace, summarises the results and asks you to confirm before flagging anything.
 4. It flags each message, one page at a time, and checks Slack's confirmation for each.
 5. It reports how many were flagged, how many failed, and any it skipped. Messages in archived channels can't be flagged, so those need a workspace admin.

@@ -1,5 +1,5 @@
 ---
-name: "unofficial-trailblazer-slack-bulk-flag"
+name: "trailblazer-slack-bulk-flag"
 description: "Unofficial, community-made skill, not affiliated with Salesforce or Slack. Flags every message in the current search results in the Trailblazer Community Slack (trailblazers.enterprise.slack.com) to Content Admins with a given reason (e.g. Promotional Content), using Claude in Chrome. Use when the user asks to report, flag or clean up spam or promotional posts found through a Slack search."
 ---
 
